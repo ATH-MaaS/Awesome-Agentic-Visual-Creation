@@ -311,6 +311,7 @@ toward more reliable and interactive visual creation systems.
 | ComfyGPT: A Self-Optimizing Multi-Agent System for Comprehensive ComfyUI Workflow Generation | 2025-03 | arXiv | [PDF](https://arxiv.org/pdf/2503.17671) |
 | ComfyGen: Prompt-Adaptive Workflows for Text-to-Image Generation | 2024-10 | arXiv | [PDF](https://arxiv.org/pdf/2410.01731) |
 | ComfyBench: Benchmarking LLM-based Agents in ComfyUI for Autonomously Designing Collaborative AI Systems | 2024-09 | CVPR 2025 | [PDF](https://arxiv.org/pdf/2409.01392) |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | [remyndai.com](https://remyndai.com) |
 
 <a id="code-driven-visual-programming"></a>
 ### ⌨️ Code-Driven Visual Programming
